@@ -1,8 +1,3 @@
-# Welcome to the SketchMark wiki!
-
-
-## What is SketchMark
-
 A library that behaves like a view library for website content.
 
 This experiment attempts to provide a solution to creating dynamic/reactive content for websites, but with less focus on the JavaScript and more on the markup.
