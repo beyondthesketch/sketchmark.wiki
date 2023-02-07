@@ -4,7 +4,7 @@ This experiment attempts to provide a solution to creating dynamic/reactive cont
 
 That is to say, writing valid HTML markup, which the library will pick up and update, when needed, without having to make complex DOM traversals.
 
-## Motivation
+# Motivation
 
 Front end view libraries and frameworks do a great job of building highly responsive, reactive, performant and slick user interfaces. They work great for building SPAs, because these are generally  mostly complex UIs that load content into a viewer of some sort.
 
@@ -18,7 +18,7 @@ However, for websites, which are generally composed more of content with simpler
 
 This means that in most cases where it is the site's content that is the subject of these components, and the components are operating on a multipage website, potentially with no central state management, which will reinitialise everything for every page load - there's a lot of overhead for what should be a simple effect. It's sort of like using a sledge hammer to hammer in a panel pin.
 
-## Goals/Objectives
+# Goals/Objectives
 
 - Be a library (not a framework) for building dynamic content, not UI: most view libraries are great for, and/or are specifically designed around building reactive and dynamic UIs and SPAs, not reactive and dynamic content for websites and PWAs.
 - Write HTML first: most view libraries and front end frameworks work JS -> HTML, we wanted to see if it could be more HTML -> JS
@@ -38,3 +38,7 @@ Other ways of dynamically updating content are centered around templating system
 The former means more bytes for the templates just as with Web Components templates.
 
 The latter means a performance hit as DOM manipulations are expensive; if these traversals are not limited by verifying that changes are actually needed, that hit has bigger impacts. Another issue with this type of solution, is that the code to apply the content change is typically not reusable as they deal with individual DOM nodes, this can lead to large blocks of code that are hard to maintain.
+
+# Hypothesis
+
+If static website content is written using only valid, semantic HTML markup, then a library can derive a template/markup structure and data model from it, which is easy to work with to dynamically update the content, because the static markup contains all the information necessary to serve as template and model.
